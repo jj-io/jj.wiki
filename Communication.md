@@ -45,7 +45,7 @@ Data Struct -> Msgpack -> AES -> byte[]
 
 ### Decrypted Body
 
-Request(Client -> Server)
+- Request (Client -> Server)
 ```
 {
     version: 0,
@@ -54,6 +54,19 @@ Request(Client -> Server)
         path: /friends/add,
         params: {
             uid: 1234567
+        }
+    }
+}
+```
+
+- Response (Server -> Client)
+```
+{
+    sequence_number: [match request's sequence_number],
+    response: {
+        error: [reason], #if have this field, means that request failed.
+        result: {
+            list:[]
         }
     }
 }
