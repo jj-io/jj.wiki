@@ -1,7 +1,6 @@
-Protocol detail
+Protocol detail 
 
-+----------------+------+  
-| length(4bytes) | body |  
-+----------------+------+  
-
+Length  | Body                   |
+--------|------------------------|
+4 bytes | AES + Secret + Msgpack |
 
