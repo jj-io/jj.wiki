@@ -6,7 +6,7 @@
 - email: Account name
 - secret: Password
 
-###Response
+####Response
 - uid string
 
 ###POST /auth/login
