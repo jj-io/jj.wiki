@@ -31,7 +31,7 @@ POST
 
 ```
 {
-    "result":"failed",
+    "result":"maintain",
     "url":"http://maintainurl." # this url will be opened directly
 }
 ```
