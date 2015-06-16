@@ -1,20 +1,33 @@
-###Method
+###POST /auth/register
 
-POST
-
-###Params
+####Params
 
 - email: Account name
 - secret: Password
 
-### Response
+###Response
+- uid
+
+###POST /auth/login
+
+####Params
+
+- email
+- secret
+
+####Response
+
+- uid
+- token
+
+#### Response protocol
 
 - Success
 
 ```
 {
     "result":200,
-    "uid":"abcdefg"
+    <response>
 }
 ```
 
