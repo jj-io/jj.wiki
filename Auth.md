@@ -27,8 +27,12 @@
 ###POST /auth/init
 ----
 
+####Params
+- token stirng
 - uid string
-- token string
+
+
+####Response
 - notify_addr []string
 - op_server_addr []string
 
