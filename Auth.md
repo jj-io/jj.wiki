@@ -1,4 +1,5 @@
 ###POST /auth/register
+----
 
 ####Params
 
@@ -6,21 +7,31 @@
 - secret: Password
 
 ###Response
-- uid
+- uid string
 
 ###POST /auth/login
+----
 
 ####Params
 
-- email
-- secret
+- email string
+- secret string
 
 ####Response
 
-- uid
-- token
+- uid string
+- token string
+- notify_server_addr []string
+- op_server_addr []string
 
-#### Response protocol
+###POST /auth/init
+- uid string
+- token string
+- notify_addr []string
+- op_server_addr []string
+
+### Response protocol
+----
 
 - Success
 
