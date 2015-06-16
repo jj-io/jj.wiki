@@ -25,6 +25,8 @@
 - op_server_addr []string
 
 ###POST /auth/init
+----
+
 - uid string
 - token string
 - notify_addr []string
