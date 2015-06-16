@@ -13,7 +13,7 @@ POST
 
 ```
 {
-    "result":"OK",
+    "result":200,
     "uid":"abcdefg"
 }
 ```
@@ -22,7 +22,7 @@ POST
 
 ```
 {
-    "result":"failed",
+    "result":400,
     "reason":"Email has been taken."  #this field will be used to show to user
 }
 ```
@@ -31,7 +31,7 @@ POST
 
 ```
 {
-    "result":"maintain",
+    "result":500,
     "url":"http://maintainurl." # this url will be opened directly
 }
 ```
