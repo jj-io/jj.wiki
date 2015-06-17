@@ -43,6 +43,8 @@ Length  | Body                   |
 
 Data Struct -> Msgpack -> AES -> byte[]
 
+* AES is using CFB mode
+
 ### Decrypted Body
 
 - Request (Client -> Server)
@@ -71,3 +73,4 @@ Data Struct -> Msgpack -> AES -> byte[]
     }
 }
 ```
+
