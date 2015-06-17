@@ -41,8 +41,7 @@ Length  | Body                   |
 
 ### Body Encryption
 
-Data Struct -> Msgpack -> AES -> byte[]
-
+encryption: `aes(msgpack(data struct))`
 * AES is using CFB mode
 
 ### Decrypted Body
