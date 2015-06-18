@@ -45,9 +45,11 @@ encryption: `aes(msgpack(data struct))`
 * AES is using CFB mode, Token is a 32bytes string 
 * Example:
 
-> token: a*32  
-> src: `fuckyoufuckyoufuckyoufuckyoufuckyoufuckyou`  
-> dest(base64 with stdencoding): `W9RNcaPMSVl9Ln5fJ1hWKUeJC+8moAloTPUv6d6J9mtVlulpzhgaU8by`  
+key | value |
+---|---|
+token|a*32 |
+src| `fuckyoufuckyoufuckyoufuckyoufuckyoufuckyou` |
+dest(base64 with stdencoding)| `W9RNcaPMSVl9Ln5fJ1hWKUeJC+8moAloTPUv6d6J9mtVlulpzhgaU8by` |
   
 ### Decrypted Body
 
