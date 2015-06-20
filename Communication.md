@@ -59,29 +59,23 @@ dest(base64 with stdencoding)| `qS49vdYuONuAdVQZkk8Fh+mdWkgWhgf6rOuS62lGluhZZ+lo
   
 ### Decrypted Body
 
-- Request (Client -> Server)
+- Request
 ```
 {
     version: 0,
-    sequence_number: [++last_one, start from 0],
-    request: {
-        path: /friends/add,
-        params: {
-            uid: 1234567
-        }
-    }
+    seq: [++last_one, start from 0],
+    path: "ping",
+    data: {params}
 }
 ```
 
-- Response (Server -> Client)
+- Response
 ```
 {
-    sequence_number: [match request's sequence_number],
-    response: {
-        error: [reason], #if have this field, means that request failed.
-        result: {
-            list:[]
-        }
+    seq: [match request's sequence_number],
+    error: [reason], #if have this field, means that request failed.
+    data: {
+        list:[]
     }
 }
 ```
