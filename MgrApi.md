@@ -1,12 +1,15 @@
-### ping
+### debug.ping
 
 - params: null
 - response: pong
 
 
-### sleep
+### debug.sleep
 
-- params: {
+- params: 
+```
+{
     second: (int),
 }
+```
 - response: null
