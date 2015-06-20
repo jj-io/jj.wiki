@@ -47,9 +47,15 @@ encryption: `aes(msgpack(data struct))`
 
 key | value |
 ---|---|
-token|a*32 |
+token|`aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa`|
+iv|`0x00~0x0f`|
 src| `fuckyoufuckyoufuckyoufuckyoufuckyoufuckyou` |
-dest(base64 with stdencoding)| `W9RNcaPMSVl9Ln5fJ1hWKUeJC+8moAloTPUv6d6J9mtVlulpzhgaU8by` |
+dest(base64 with stdencoding)| `9edxYuCjuqHpIRAm7vwKy88uzw9EWSVWON9D2rR4LTJyuq0YAnbWPjgy` |
+---|---|
+token|`aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa`|
+iv|[]byte(`b1d15254f0f0417d`)|
+src| `fuckyoufuckyoufuckyoufuckyoufuckyoufuckyou` |
+dest(base64 with stdencoding)| `qS49vdYuONuAdVQZkk8Fh+mdWkgWhgf6rOuS62lGluhZZ+loYJZy5yS5` |
   
 ### Decrypted Body
 
