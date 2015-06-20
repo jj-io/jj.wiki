@@ -21,8 +21,7 @@
 
 - uid string
 - token string
-- notify_server_addr []string
-- op_server_addr []string
+- mgraddr string
 
 ###POST /auth/init
 ----
@@ -31,10 +30,8 @@
 - token stirng
 - uid string
 
-
 ####Response
-- notify_addr []string
-- op_server_addr []string
+- mgraddr string
 
 ### Response protocol
 ----
