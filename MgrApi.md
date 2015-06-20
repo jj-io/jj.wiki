@@ -1,7 +1,7 @@
 ### debug.ping
 
 - params: null
-- response: pong
+- response: `"pong"`
 
 
 ### debug.sleep
