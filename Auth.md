@@ -21,7 +21,7 @@
 
 - uid string
 - token string
-- mgraddr string
+- mgraddr []string
 
 ###POST /auth/init
 ----
@@ -31,7 +31,7 @@
 - uid string
 
 ####Response
-- mgraddr string
+- mgraddr []string
 
 ### Response protocol
 ----
