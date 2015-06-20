@@ -59,6 +59,6 @@
 ```
 {
     "result":500,
-    "url":"http://maintainurl." # this url will be opened directly
+    "reason":"http://maintainurl." # this url will be opened directly
 }
 ```
