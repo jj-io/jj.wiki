@@ -11,22 +11,14 @@ protocol: [[Protocol.AesJSON]]
 
 - initRequired: false
 - params: 
-```
-{
-    second: (int),
-    millisecond: (int)
-}
-```
+    - second: (int),
+    - millisecond: (int)
 - response: null
 
 ### init
 
 - params:
-```
-{
-    uid: (int)
-}
-```
+    - uid: (int)
 - response: null
 - error: if uid is not found
 
