@@ -1,3 +1,5 @@
+mgr is using [[Protocol aes_msgpack]]
+
 ### debug.ping
 
 - params: null
