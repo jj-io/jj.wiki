@@ -1,3 +1,5 @@
+protocol: [[Protocol.Http]]
+
 ###POST /auth/register
 ----
 
