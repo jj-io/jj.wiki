@@ -1,8 +1,36 @@
 ### Protocol detail 
 
-Header - 4Byte | Meta - Msgpack   | Body - Aes(Token, Msgpack) |
----------------|------------------|----------------------------|
-TotalLength    | Seq+Version+Path | RequestParams or Response  |
+Header - 4Byte | Meta - Msgpack   | Body - Aes(Token, Msgpack)      |
+---------------|------------------|---------------------------------|
+TotalLength    | Seq+Version+Path | RequestParams or ResponseResult |
+
+### how to read
+
+When a request/response is coming, read the first 4 byte to determine the total length of request.
+So you can read `Meta` and `Body` in one syscall and put it into memory.
+Send the raw bytes to a worker thread and start to read the next request/response.
+
+### Header
+
+`Header` is a uint32 number, the length of `Meta` and `Body`.
+
+### Meta
+- Request Meta
+```
+{
+    version: 0,
+    seq: [++last_one, start from 0],
+    path: "ping",
+}
+```
+
+- Response Meta
+```
+{
+    seq: [match request's sequence_number],
+    error: [reason], #if have this field, means that request failed.
+}
+```
 
 ### Body Encryption
 
@@ -21,22 +49,4 @@ token|`aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa`|
 iv|[]byte(`"b1d15254f0f0417d"`)|
 src| `fuckyoufuckyoufuckyoufuckyoufuckyoufuckyou` |
 dest(base64 with stdencoding)| `qS49vdYuONuAdVQZkk8Fh+mdWkgWhgf6rOuS62lGluhZZ+loYJZy5yS5` |
-  
-### Decrypted Body
 
-- Request Meta
-```
-{
-    version: 0,
-    seq: [++last_one, start from 0],
-    path: "ping",
-}
-```
-
-- Response Meta
-```
-{
-    seq: [match request's sequence_number],
-    error: [reason], #if have this field, means that request failed.
-}
-```
