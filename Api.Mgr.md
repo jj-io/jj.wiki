@@ -1,4 +1,4 @@
-protocol: [[Protocol.AesMsgpack]]
+protocol: [[Protocol.AesJSON]]
 
 ### debug.ping
 
