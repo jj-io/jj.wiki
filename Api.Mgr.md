@@ -1,4 +1,4 @@
-mgr is using [[Protocol aes_msgpack]]
+mgr is using [[Protocol.AesMsgpack]]
 
 ### debug.ping
 
