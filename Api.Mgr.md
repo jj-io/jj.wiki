@@ -12,6 +12,18 @@ protocol: [[Protocol.AesJSON]]
 ```
 {
     second: (int),
+    millisecond: (int)
 }
 ```
 - response: null
+
+## init
+
+- params:
+```
+{
+    uid: (int)
+}
+```
+- response: null
+- error: if uid is not found
