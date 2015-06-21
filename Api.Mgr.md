@@ -2,12 +2,14 @@ protocol: [[Protocol.AesJSON]]
 
 ### debug.ping
 
+- initRequired: false
 - params: null
 - response: `"pong"`
 
 
 ### debug.sleep
 
+- initRequired: false
 - params: 
 ```
 {
@@ -17,7 +19,7 @@ protocol: [[Protocol.AesJSON]]
 ```
 - response: null
 
-## init
+### init
 
 - params:
 ```
@@ -27,3 +29,14 @@ protocol: [[Protocol.AesJSON]]
 ```
 - response: null
 - error: if uid is not found
+
+### user.friendList
+
+- params:
+    - limit(optional): (int)
+- response:
+```
+[{
+    "name": "",
+},{...}]
+```
