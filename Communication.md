@@ -35,14 +35,14 @@
 
 ### Protocol detail 
 
-Length  | Body                   |
---------|------------------------|
-4 bytes | AES + Token + Msgpack |
+Header - 4Byte | Meta - Msgpack   | Body - Aes(Token, Msgpack) |
+---------------|------------------|----------------------------|
+TotalLength    | Seq+Version+Path | RequestParams or Response  |
 
 ### Body Encryption
 
-encryption: `aes(msgpack(data struct))`
-* AES is using CFB mode, Token is a 32bytes string 
+encryption: `aes(Token, iv, msgpack(data struct))`
+* AES is using CFB mode, Token is a 32bytes string
 * Example:
 
 key | value |
