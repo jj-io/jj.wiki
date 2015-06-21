@@ -17,6 +17,7 @@ protocol: [[Protocol.AesJSON]]
 
 ### init
 
+- initRequired: false
 - params:
     - uid: (int)
 - response: null
