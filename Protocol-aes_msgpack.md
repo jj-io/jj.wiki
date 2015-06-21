@@ -1,10 +1,9 @@
-### Protocol detail 
 
 Header - 4Byte | Meta - Msgpack   | Body - Aes(Token, Msgpack)      |
 ---------------|------------------|---------------------------------|
 TotalLength    | Seq+Version+Path | RequestParams or ResponseResult |
 
-### how to read
+### How to read
 
 When a request/response is coming, read the first 4 byte to determine the total length of request.
 So you can read `Meta` and `Body` in one syscall and put it into memory.
