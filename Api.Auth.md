@@ -24,6 +24,7 @@ protocol: [[Protocol.Http]]
 - uid string
 - token string
 - mgraddr []string
+- notifyaddr []string
 
 ###POST /auth/init
 ----
@@ -34,6 +35,7 @@ protocol: [[Protocol.Http]]
 
 ####Response
 - mgraddr []string
+- notifyaddr []string
 
 ### Response protocol
 ----
