@@ -10,10 +10,8 @@ protocol: [[Protocol.AesJSON]]
 ### debug.sleep
 
 - initRequired: false
-- params: 
-    - second: (int),
-    - millisecond: (int)
-- response: null
+- params: `"1s"` <string>
+- response: <string>
 
 ### init
 
