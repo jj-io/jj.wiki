@@ -25,9 +25,11 @@ protocol: [[Protocol.AesJSON]]
 
 - params:
     - limit(optional): (int)
-- response:
-```
-[{
-    "name": "",
-},{...}]
-```
+- response(list):
+    - email
+    - uid
+
+### session.list
+
+- params: nil
+- response: (list)
